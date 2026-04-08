@@ -81,11 +81,19 @@ export class DocsParserService {
 
   private extractImagePaths(relativePath: string, text: string): string[] {
     const fileDir = path.posix.dirname(relativePath.replace(/\\/g, '/'));
-    const regex = /!\[[^\]]*\]\(([^)]+)\)/g;
     const found = new Set<string>();
+    const refs: string[] = [];
 
-    for (const match of text.matchAll(regex)) {
-      const rawRef = (match[1] ?? '').trim();
+    for (const match of text.matchAll(/!\[[^\]]*\]\(([^)]+)\)/g)) {
+      refs.push((match[1] ?? '').trim());
+    }
+    for (const match of text.matchAll(
+      /<img[^>]+src=["']([^"']+)["'][^>]*>/gi,
+    )) {
+      refs.push((match[1] ?? '').trim());
+    }
+
+    for (const rawRef of refs) {
       if (!rawRef) {
         continue;
       }
@@ -95,18 +103,34 @@ export class DocsParserService {
         continue;
       }
 
-      if (/^(https?:|data:)/i.test(firstToken)) {
+      if (/^data:/i.test(firstToken)) {
+        continue;
+      }
+
+      if (/^https?:/i.test(firstToken)) {
+        const marker = '/readme/';
+        const lower = firstToken.toLowerCase();
+        const idx = lower.indexOf(marker);
+        if (idx >= 0) {
+          const normalizedRemote = path.posix
+            .normalize(firstToken.slice(idx + 1))
+            .replace(/^\/+/, '');
+          found.add(normalizedRemote);
+        } else {
+          found.add(firstToken);
+        }
         continue;
       }
 
       const normalized = path.posix.normalize(
         path.posix.join(fileDir, firstToken),
       );
-      if (normalized.startsWith('..')) {
+      const trimmed = normalized.replace(/^\/+/, '');
+      if (trimmed.startsWith('..')) {
         continue;
       }
 
-      found.add(normalized);
+      found.add(trimmed);
     }
 
     return [...found];

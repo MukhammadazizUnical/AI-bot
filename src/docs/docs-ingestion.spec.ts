@@ -88,4 +88,74 @@ describe('Docs ingestion and confidence', () => {
     );
     expect(confidenceService.canAnswer(0.1, true)).toBe(false);
   });
+
+  it('prioritizes chunks with phrase and path relevance', () => {
+    indexService.replaceIndex(
+      [
+        {
+          id: '1',
+          path: 'guides/security/password-reset.md',
+          content: 'To reset password, open settings and choose reset option.',
+        },
+        {
+          id: '2',
+          path: 'guides/billing/invoices.md',
+          content: 'Billing invoices can be downloaded from the finance page.',
+        },
+      ],
+      'local',
+    );
+
+    const results = indexService.retrieve('how to reset password', 2);
+
+    expect(results).toHaveLength(1);
+    expect(results[0]?.id).toBe('1');
+    expect(results[0]?.score).toBeGreaterThan(0.5);
+  });
+
+  it('boosts module-matching paths for module-specific queries', () => {
+    indexService.replaceIndex(
+      [
+        {
+          id: '1',
+          path: 'uz/readme/hisobotlar/savdo.md',
+          content: 'Sales module daily report and order metrics.',
+        },
+        {
+          id: '2',
+          path: 'uz/readme/hisobotlar/crm.md',
+          content: 'CRM module customer profile and segmentation.',
+        },
+      ],
+      'local',
+    );
+
+    const results = indexService.retrieve('savdo moduli hisobot', 2);
+
+    expect(results[0]?.id).toBe('1');
+    expect(results[0]?.score).toBeGreaterThan(results[1]?.score ?? 0);
+  });
+
+  it('learns module hints dynamically from docs paths', () => {
+    indexService.replaceIndex(
+      [
+        {
+          id: '1',
+          path: 'uz/readme/warehouse/ombor-qoldiq.md',
+          content: 'Inventory balance and stock availability report.',
+        },
+        {
+          id: '2',
+          path: 'uz/readme/hisobotlar/crm.md',
+          content: 'CRM report with customer activity.',
+        },
+      ],
+      'local',
+    );
+
+    const results = indexService.retrieve('ombor qoldiq hisobot', 2);
+
+    expect(results[0]?.id).toBe('1');
+    expect(results[0]?.score).toBeGreaterThan(results[1]?.score ?? 0);
+  });
 });

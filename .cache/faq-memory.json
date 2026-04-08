@@ -1,0 +1,62 @@
+[
+  {
+    "question": "menga savdoda savdo modulini qaerdaligini surat bilan korsat",
+    "answer": "Qisqa javob:\nSavdo modulini topish uchun chap tomondagi menyudan \"Savdo\" bo'limini tanlang va \"Savdolar\" sahifasiga o'ting.\n\nBatafsil:\nQuyidagi rasmda ko'rsatilgan. Savdo moduli orqali siz tizimda yaratilgan barcha savdolarni ko'rishingiz va boshqarishingiz mumkin.\n\nQanday qilish:\n1. Chap tomondagi menyudan \"Savdo\" bo'limini toping.\n2. \"Savdo\" bo'limini bosing.\n3. \"Savdolar\" sahifasiga o'ting.\n\nManba:\nhttps://docs.bito.online/readme/savdo/savdolar\n\nTavsiya etiladigan keyingi qadamlar:\n1. Men siz uchun mos bo'lim va amaliy qadamlarni avtomatik chiqardim, shu bo'yicha tekshirib chiqing.\n2. Natijani bir xil test holatda qayta sinab, oldingi holat bilan solishtiring.\n3. Shu jarayon bo'yicha keyingi amaliy qadamni ham avtomatik tayyorlab beraman.",
+    "updatedAt": "2026-04-08T12:28:58.303Z",
+    "count": 10
+  },
+  {
+    "question": "menga shu oynada qanaqa filterlar qoshsam boladi",
+    "answer": "Qisqa javob:\nQisqa javob: Oynada turli xil filtrlar qo'shishingiz mumkin.\n\nBatafsil:\nBatafsil: Siz \"Kassa aylanmasi hisoboti\" oynasida turli xil filtrlar qo'shishingiz mumkin. Bu filtrlar sizga ma'lumotlarni saralash va kerakli natijalarni ko'rishga yordam beradi.\n\nQanday qilish:\n1. Sana: Ma'lum bir sanalar oralig'idagi ma'lumotlarni ko'rish uchun.\n2. Tashkilot: Ma'lum bir tashkilotga tegishli ma'lumotlarni ko'rish uchun.\n3. Kassa: Ma'lum bir kassaga tegishli ma'lumotlarni ko'rish uchun.\n\nManba:\nhttps://docs.bito.online/readme/hisobotlar/moliya\n\nTavsiya etiladigan keyingi qadamlar:\n1. Men siz uchun mos bo'lim va amaliy qadamlarni avtomatik chiqardim, shu bo'yicha tekshirib chiqing.\n2. Natijani bir xil test holatda qayta sinab, oldingi holat bilan solishtiring.\n3. /language buyrug'i orqali ",
+    "updatedAt": "2026-04-08T10:40:17.235Z",
+    "count": 1
+  },
+  {
+    "question": "savdo oynasidan screenshot ber.",
+    "answer": "Qisqa javob:\nQisqa javob: Savdo oynasining skrinshoti mahsulotlarni qo'shish va savdo jarayonini boshqarish uchun kerak.\n\nBatafsil:\nBatafsil: Savdo oynasi - bu mahsulotlarni sotish, narxlarni belgilash va to'lovlarni amalga oshirish uchun ishlatiladigan interfeys. Skrinshot sizga ushbu oynaning vizual ko'rinishini va funksiyalarini tushunishga yordam beradi.\n\nQanday qilish:\n1. Mahsulot qo'shish: Mahsulot qidirish maydoniga mahsulot nomini yozing va ro'yxatdan kerakli mahsulotni tanlang.\n2. Filterdan foydalanish: Qidiruv maydoni yonidagi filter belgisini orqali qo'shimcha filterlarni oching. Bu filterlar mahsulotlarni aniqroq saralashga yordam beradi.\n3. Narxni belgilash: Mahsulot narxi qaysi narx turi bo‘yicha olinishini tanlang (masalan: do‘kondagi narx).\n\nManba:\nhttps://docs.bito.online/",
+    "updatedAt": "2026-04-08T10:33:21.229Z",
+    "count": 1
+  },
+  {
+    "question": "Ben şu salgı aynasını suratına yöneltirim.",
+    "answer": "Qisqa javob:\nKechirasiz, men sizning savolingizni tushunmadim.\n\nBatafsil:\n\"Salgı aynası\" nima ekanligini bilmayman. Agar siz BITO ERP tizimidagi muammo haqida so'rayotgan bo'lsangiz, iltimos, aniqroq tushuntiring.\n\nQanday qilish:\n1. Bu bo‘lim mahsulot va xizmatlar uchun ishlatiladigan o‘lchov birliklarini yaratish va boshqarish uchun mo‘ljallangan.\n2. Har bir mahsulot (masalan: dona, kg, litr) aynan shu yerda yaratilgan birlik orqali hisoblanadi.\n3. Unsuccessful — the number of visits that did not result in an order or sale.\n\nManba:\nhttps://docs.bito.online/readme/sozlamalar\n\nTavsiya etiladigan keyingi qadamlar:\n1. Men siz uchun mos bo'lim va amaliy qadamlarni avtomatik chiqardim, shu bo'yicha tekshirib chiqing.\n2. Natijani bir xil test holatda qayta sinab, oldingi holat bilan solishtiring",
+    "updatedAt": "2026-04-08T10:32:43.981Z",
+    "count": 1
+  },
+  {
+    "question": "Savdo yaratish uchun menga nimalar kerak bo'ladi?",
+    "answer": "Qisqa javob:\nQisqa javob: Savdo yaratish uchun sizga mijoz, mahsulotlar, narxlar va to'lov ma'lumotlari kerak bo'ladi.\n\nBatafsil:\nBatafsil: Savdo yaratishda bir nechta bosqich bor: asosiy ma'lumotlar, mahsulotlar, qo'shimcha xarajatlar va to'lov. Asosiy ma'lumotlarga mijoz, sana, mas'ul shaxs va valyuta kiradi.\n\nQanday qilish:\n1. Chap menyudan \"Savdo\" bo'limiga o'ting.\n2. \"Yaratish\" tugmasini bosing.\n3. Asosiy ma'lumotlarni kiriting: mijozni tanlang, sanani ko'rsating, mas'ul shaxsni tanlang va valyutani belgilang.\n\nManba:\nhttps://docs.bito.online/readme/savdo/qaytarish\n\nTavsiya etiladigan keyingi qadamlar:\n1. Men siz uchun mos bo'lim va amaliy qadamlarni avtomatik chiqardim, shu bo'yicha tekshirib chiqing.\n2. Natijani bir xil test holatda qayta sinab, oldingi holat bilan solishtiring.\n3. ",
+    "updatedAt": "2026-04-08T10:31:56.121Z",
+    "count": 1
+  },
+  {
+    "question": "savdo boʻlimida savdo yaratmoqchiman. Shu haqida menga toʻliq maʼlumot berish iloji boʻlsa, suratlar bilan.",
+    "answer": "Qisqa javob:\nSavdo yaratish haqida ma'lumot beraman.\n\nBatafsil:\nSavdo bo'limi - bu mahsulot sotish, savdo hujjatlari va mijozlar bilan ishlash uchun. Qanday yaratiladi: 1.\n\nQanday qilish:\n1. Chap menyudan Savdo bo'limiga o'ting.\n2. Sotuvlar sahifasini oching.\n3. Yangi savdo yaratish uchun tugmani bosing (rasmda ko'rsatilgan).\n\nManba:\nhttps://docs.bito.online/readme/savdo/savdolar\n\nTavsiya etiladigan keyingi qadamlar:\n1. Men siz uchun mos bo'lim va amaliy qadamlarni avtomatik chiqardim, shu bo'yicha tekshirib chiqing.\n2. Natijani bir xil test holatda qayta sinab, oldingi holat bilan solishtiring.\n3. /language buyrug'i orqali tilni almashtirib, tushunarli formatda javob oling.",
+    "updatedAt": "2026-04-08T10:31:19.957Z",
+    "count": 1
+  },
+  {
+    "question": "Sağda bölümü de yani sağda yaratmak için önce benim hakkımı vermeleri gerekiyor. Benim hakkımı vermezlerse ben yapmam.",
+    "answer": "Qisqa javob:\nSizning savolingizdan kelib chiqib, siz BITO ERP tizimida \"o'ngdagi bo'lim\" deb nomlangan qismni yaratish huquqiga ega bo'lishni xohlaysiz.\n\nBatafsil:\nMumkin bo'lgan sabablar: *   Sizda yetarli ruxsat yo'q. *   Bu funksiya sizning tarif rejangizda mavjud emas.\n\nQanday qilish:\n1. Sizda yetarli ruxsat yo'q.\n2. Bu funksiya sizning tarif rejangizda mavjud emas.\n3. Tizimda xatolik mavjud.\n\nManba:\nhttps://docs.bito.online/readme/sozlamalar\n\nTavsiya etiladigan keyingi qadamlar:\n1. Men siz uchun mos bo'lim va amaliy qadamlarni avtomatik chiqardim, shu bo'yicha tekshirib chiqing.\n2. Natijani bir xil test holatda qayta sinab, oldingi holat bilan solishtiring.\n3. /language buyrug'i orqali tilni almashtirib, tushunarli formatda javob oling.",
+    "updatedAt": "2026-04-08T10:30:40.922Z",
+    "count": 1
+  },
+  {
+    "question": "savdani bekor qilmoqchiman",
+    "answer": "Qisqa javob:\nSavdoni bekor qilishingiz mumkin.\n\nBatafsil:\nBuning uchun: 1. Savdo hujjatini oching.\n\nQanday qilish:\n1. Savdo hujjatini oching.\n2. \"Bekor qilish\" tugmasini bosing.\n3. Savdo raqami\n\nManba:\nhttps://docs.bito.online/readme/savdo/savdolar\n\nTavsiya etiladigan keyingi qadamlar:\n1. Men siz uchun mos bo'lim va amaliy qadamlarni avtomatik chiqardim, shu bo'yicha tekshirib chiqing.\n2. Natijani bir xil test holatda qayta sinab, oldingi holat bilan solishtiring.\n3. /language buyrug'i orqali tilni almashtirib, tushunarli formatda javob oling.",
+    "updatedAt": "2026-04-08T10:25:03.484Z",
+    "count": 1
+  },
+  {
+    "question": "qanday qilib savdoi ayratish mumkun",
+    "answer": "Qisqa javob:\nQisqa javob: \"Savdoni ayratish\" deganda nimani tushunayotganingizni aniqlashtiring.\n\nBatafsil:\nBatafsil: \"Savdoni ayratish\" iborasi bilan siz nimani nazarda tutayotganingizni tushunishim kerak. Ehtimol, siz savdoni bekor qilish, savdoni tahrirlash yoki savdo hisobotini olishni nazarda tutgandirsiz.\n\nQanday qilish:\n1. Savdoni bekor qilmoqchimisiz?\n2. Savdoga o'zgartirish kiritmoqchimisiz?\n3. Savdo hisobotini olmoqchimisiz?\n\nManba:\nhttps://docs.bito.online/readme/savdo/savdolar\n\nTavsiya etiladigan keyingi qadamlar:\n1. Men siz uchun mos bo'lim va amaliy qadamlarni avtomatik chiqardim, shu bo'yicha tekshirib chiqing.\n2. Natijani bir xil test holatda qayta sinab, oldingi holat bilan solishtiring.\n3. /language buyrug'i orqali tilni almashtirib, tushunarli formatda javob oling.",
+    "updatedAt": "2026-04-08T10:23:36.756Z",
+    "count": 2
+  },
+  {
+    "question": "mega qanday qilib mahsulot yaratishni orgat suratlar bilan",
+    "answer": "Qisqa javob:\nMahsulot yaratish juda oson.\n\nBatafsil:\nBatafsil: Mahsulot yaratish uchun, avvalo, BITO ERP tizimiga kiring. So'ngra, \"Ombor\" bo'limiga o'ting va \"Mahsulotlar\" sahifasini oching.\n\nQanday qilish:\n1. \"Ombor\" bo'limiga o'ting.\n2. \"Mahsulotlar\" sahifasini oching.\n3. \"Yangi mahsulot\" tugmasini bosing.\n\nManba:\nhttps://docs.bito.online/readme/ombor/mahsulotlar\n\nAniqlashtirish uchun savollar yoki yanada kuchliroq javob berish uchun takliflar:\nAgar xohlasangiz, aniq bo'lim nomini yozing, javobni yanada kuchaytiraman.",
+    "updatedAt": "2026-04-08T09:34:01.194Z",
+    "count": 1
+  }
+]

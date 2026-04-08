@@ -13,6 +13,9 @@ const messages: Record<
     askLanguage: string;
     invalidLanguage: string;
     askQuestion: string;
+    languageUpdated: string;
+    languageHint: string;
+    commandsHelp: string;
     greetingHelp: string;
     cannotHelp: string;
     docsSyncing: string;
@@ -24,6 +27,10 @@ const messages: Record<
     invalidLanguage:
       'Iltimos, quyidagilardan birini tanlang: Uzbek, Russian, English, Kazakh.',
     askQuestion: 'Qaysi savolni bermoqchisiz?',
+    languageUpdated: 'Til yangilandi.',
+    languageHint: 'Tilni o`zgartirish uchun /language buyrug`idan foydalaning.',
+    commandsHelp:
+      'Buyruqlar:\n/start - botni boshlash\n/language - tilni almashtirish\n/help - yordam',
     greetingHelp:
       'Salom! Men hujjatlar asosida javob beraman. Iltimos, mahsulot bo`yicha aniq savol yuboring.',
     cannotHelp:
@@ -38,6 +45,10 @@ const messages: Record<
     invalidLanguage:
       'Пожалуйста, выберите один из вариантов: Uzbek, Russian, English, Kazakh.',
     askQuestion: 'Какой вопрос вы хотите задать?',
+    languageUpdated: 'Язык обновлен.',
+    languageHint: 'Чтобы сменить язык, используйте команду /language.',
+    commandsHelp:
+      'Команды:\n/start - начать\n/language - сменить язык\n/help - помощь',
     greetingHelp:
       'Здравствуйте! Я отвечаю на основе документации. Пожалуйста, задайте конкретный вопрос по продукту.',
     cannotHelp:
@@ -50,6 +61,10 @@ const messages: Record<
     askLanguage: 'Choose language: Uzbek, Russian, English, Kazakh.',
     invalidLanguage: 'Please choose one of: Uzbek, Russian, English, Kazakh.',
     askQuestion: 'What question do you want to ask?',
+    languageUpdated: 'Language updated.',
+    languageHint: 'Use /language to change language anytime.',
+    commandsHelp:
+      'Commands:\n/start - start bot\n/language - change language\n/help - help',
     greetingHelp:
       'Hi! I answer from the documentation. Please ask a specific product question.',
     cannotHelp:
@@ -62,6 +77,10 @@ const messages: Record<
     invalidLanguage:
       'Өтінеміз, келесі нұсқалардың бірін таңдаңыз: Uzbek, Russian, English, Kazakh.',
     askQuestion: 'Қандай сұрақ қойғыңыз келеді?',
+    languageUpdated: 'Тіл жаңартылды.',
+    languageHint: 'Тілді өзгерту үшін /language пәрменін қолданыңыз.',
+    commandsHelp:
+      'Пәрмендер:\n/start - бастау\n/language - тілді өзгерту\n/help - көмек',
     greetingHelp:
       'Сәлем! Мен құжаттамаға сүйеніп жауап беремін. Өнім бойынша нақты сұрақ жіберіңіз.',
     cannotHelp:

@@ -13,6 +13,13 @@ export interface AppConfig {
   docsIngestIntervalMinutes: number;
   docsRepoWorkdir: string;
   docsLocalPath?: string;
+  docsPublicBaseUrl: string;
+  docsWebBaseUrl: string;
+  docsImageCachePath: string;
+  defaultFallbackImagePath: string;
+  sessionsStoragePath: string;
+  faqMemoryPath: string;
+  inactiveReminderMinutes: number;
   retrievalTopK: number;
   confidenceThreshold: number;
   supportWebhookUrl?: string;
@@ -40,6 +47,19 @@ export function loadAppConfig(): AppConfig {
     docsRepoWorkdir:
       process.env.DOCS_REPO_WORKDIR ?? '.cache/bito-docs-repository',
     docsLocalPath: process.env.DOCS_LOCAL_PATH,
+    docsPublicBaseUrl:
+      process.env.DOCS_PUBLIC_BASE_URL ?? 'https://docs.bito.online',
+    docsWebBaseUrl: process.env.DOCS_WEB_BASE_URL ?? 'https://docs.bito.online',
+    docsImageCachePath:
+      process.env.DOCS_IMAGE_CACHE_PATH ?? '.cache/docs-images',
+    defaultFallbackImagePath:
+      process.env.DEFAULT_FALLBACK_IMAGE_PATH ?? 'image-1.png',
+    sessionsStoragePath:
+      process.env.SESSIONS_STORAGE_PATH ?? '.cache/bot-sessions.json',
+    faqMemoryPath: process.env.FAQ_MEMORY_PATH ?? '.cache/faq-memory.json',
+    inactiveReminderMinutes: Number(
+      process.env.INACTIVE_REMINDER_MINUTES ?? '60',
+    ),
     retrievalTopK: Number(process.env.RETRIEVAL_TOP_K ?? '5'),
     confidenceThreshold: Number(process.env.CONFIDENCE_THRESHOLD ?? '0.2'),
     supportWebhookUrl: process.env.SUPPORT_WEBHOOK_URL,
@@ -119,6 +139,13 @@ export function validateAppConfig(config: AppConfig): void {
 
   if (Number.isNaN(config.retrievalTopK) || config.retrievalTopK <= 0) {
     throw new Error('RETRIEVAL_TOP_K must be a positive number');
+  }
+
+  if (
+    Number.isNaN(config.inactiveReminderMinutes) ||
+    config.inactiveReminderMinutes <= 0
+  ) {
+    throw new Error('INACTIVE_REMINDER_MINUTES must be a positive number');
   }
 
   if (

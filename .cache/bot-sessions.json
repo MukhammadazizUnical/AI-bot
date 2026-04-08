@@ -1,0 +1,45 @@
+[
+  {
+    "userId": "6391789728",
+    "state": "active",
+    "lastSeenAt": "2026-04-08T12:30:09.770Z",
+    "language": "uz",
+    "selectedModule": "hisobotlar",
+    "pendingQuestion": "manga bito haqida gapirib ber",
+    "pendingClarificationAskedAt": "2026-04-08T12:29:14.502Z",
+    "pendingClarificationStep": 2,
+    "pendingClarificationAnswers": [
+      "umumiy bito haqida bilmoqchiman"
+    ],
+    "pendingClarificationQuestions": [
+      "manga bo'yicha savolingiz qaysi bo'limga tegishli?",
+      "Jarayonning qaysi qadamida noaniqlik bor?",
+      "Sizga aniq qanday yakuniy natija kerak?"
+    ]
+  },
+  {
+    "userId": "5871947715",
+    "state": "active",
+    "lastSeenAt": "2026-04-08T08:18:38.318Z",
+    "language": "uz",
+    "selectedModule": "hisobotlar",
+    "inactiveReminderSentAt": "2026-04-08T09:36:38.755Z"
+  },
+  {
+    "userId": "8243954530",
+    "state": "active",
+    "lastSeenAt": "2026-04-08T10:24:34.458Z",
+    "language": "uz",
+    "selectedModule": "other",
+    "pendingQuestion": "Eng kop sotilgan mahsulotlarimni qanday koraman",
+    "pendingClarificationAskedAt": "2026-04-08T10:24:34.458Z",
+    "pendingClarificationStep": 1,
+    "pendingClarificationAnswers": [],
+    "pendingClarificationQuestions": [
+      "sotilgan bo'yicha savolingiz qaysi bo'limga tegishli?",
+      "Jarayonning qaysi qadamida noaniqlik bor?",
+      "Sizga aniq qanday yakuniy natija kerak?"
+    ],
+    "inactiveReminderSentAt": "2026-04-08T11:24:34.781Z"
+  }
+]
